@@ -4,38 +4,40 @@ A beginner-friendly Python learning repository.
 
 This repository contains my Python learning journey, practice codes, and small projects while improving my programming skills.
 
-## first start whit basics directory 
+ 
 ## Basics
 
-1. [Hello World](https://github.com/porialinux/learnpython/blob/main/01-basics/hello_world.py)
+Start with the basics directory, then move on to intermediate and advanced topics.
 
-2. [Variables](https://github.com/porialinux/learnpython/blob/main/01-basics/variables.py)
+1. [Hello World](https://github.com/porialinux/learnpython/blob/main/basic/hello_world.py)
 
-3. [Data Types](https://github.com/porialinux/learnpython/blob/main/01-basics/data_types.py)
+2. [Variables](https://github.com/porialinux/learnpython/blob/main/basic/variables.py)
 
-4. [Input](https://github.com/porialinux/learnpython/blob/main/01-basics/input.py)
+3. [Data Types](https://github.com/porialinux/learnpython/blob/main/basic/data_types.py)
 
-5. [Operators](https://github.com/porialinux/learnpython/blob/main/01-basics/operators.py)
+4. [Input](https://github.com/porialinux/learnpython/blob/main/basic/input.py)
 
-6. [If Else](https://github.com/porialinux/learnpython/blob/main/01-basics/if_else.py)
+5. [Operators](https://github.com/porialinux/learnpython/blob/main/basic/operators.py)
 
-7. [For Loop](https://github.com/porialinux/learnpython/blob/main/01-basics/for_loop.py)
+6. [If Else](https://github.com/porialinux/learnpython/blob/main/basic/if_else.py)
 
-8. [For Loop with Lists](https://github.com/porialinux/learnpython/blob/main/01-basics/for_list.py)
+7. [Loops](https://github.com/porialinux/learnpython/blob/main/basic/loops.py)
 
-9. [While Loop](https://github.com/porialinux/learnpython/blob/main/01-basics/while_loop.py)
+8. [For Loop with Lists](https://github.com/porialinux/learnpython/blob/main/basic/for_list.py)
 
-10. [Break and Continue](https://github.com/porialinux/learnpython/blob/main/01-basics/break_continue.py)
+9. [While Loop](https://github.com/porialinux/learnpython/blob/main/basic/while_loop.py)
 
-11. [Lists](https://github.com/porialinux/learnpython/blob/main/01-basics/lists.py)
+10. [Break and Continue](https://github.com/porialinux/learnpython/blob/main/basic/break_continue.py)
 
-12. [Tuples](https://github.com/porialinux/learnpython/blob/main/01-basics/tuples.py)
+11. [Lists](https://github.com/porialinux/learnpython/blob/main/basic/lists.py)
 
-13. [Dictionaries](https://github.com/porialinux/learnpython/blob/main/01-basics/dictionaries.py)
+12. [Tuples](https://github.com/porialinux/learnpython/blob/main/basic/tuples.py)
 
-14. [Functions](https://github.com/porialinux/learnpython/blob/main/01-basics/functions.py)
+13. [Dictionaries](https://github.com/porialinux/learnpython/blob/main/basic/dictionaries.py)
 
-15. [Function Arguments](https://github.com/porialinux/learnpython/blob/main/01-basics/function_arguments.py)
+14. [Functions](https://github.com/porialinux/learnpython/blob/main/basic/functions.py)
+
+15. [Function Arguments](https://github.com/porialinux/learnpython/blob/main/basic/function_arguments.py)
 
 ## Intermediate
 
@@ -57,15 +59,17 @@ This repository contains my Python learning journey, practice codes, and small p
 
 ## Advanced
 
-1. [OOP](https://github.com/porialinux/learnpython/blob/main/learn-python/advanced/oop.py)
+1. [OOP](https://github.com/porialinux/learnpython/blob/main/advanced/oop.py)
 
-2. [Classes](https://github.com/porialinux/learnpython/blob/main/learn-python/advanced/classes.py)
+2. [Classes](https://github.com/porialinux/learnpython/blob/main/advanced/classes.py)
 
-3. [Inheritance](https://github.com/porialinux/learnpython/blob/main/learn-python/advanced/inheritance.py)
+3. [Inheritance](https://github.com/porialinux/learnpython/blob/main/advanced/inheritance.py)
 
-4. [Encapsulation](https://github.com/porialinux/learnpython/blob/main/learn-python/advanced/encapsulation.py)
+4. [Encapsulation](https://github.com/porialinux/learnpython/blob/main/advanced/encapsulation.py)
 
-5. [Polymorphism](https://github.com/porialinux/learnpython/blob/main/learn-python/advanced/polymorphism.py)
+5. [Polymorphism](https://github.com/porialinux/learnpython/blob/main/advanced/polymorphism.py)
+## Topics covered
+
 * Python basics
 * Variables and data types
 * Conditions and loops
@@ -85,7 +89,7 @@ python --version
 Clone the repository:
 
 ```bash
-git clone git@github.com:porialinux/learnpython.git
+git clone https://github.com/porialinux/learnpython.git
 ```
 
 Go to the project directory:
@@ -97,17 +101,17 @@ cd learnpython
 Run a Python file:
 
 ```bash
-python hello_world.py
+python basic/hello_world.py
 ```
 
 ## 📂 Project Structure
 
 ```
 learnpython/
-│
-├── hello_world.py
-├── exercises/
-├── projects/
+├── basic/          # variables, loops, functions, ...
+├── intermediate/   # strings, sets, exceptions, JSON, ...
+├── advanced/       # OOP: classes, inheritance, polymorphism, ...
+├── project/        # small practice projects (calculator, ...)
 └── README.md
 ```
 
@@ -128,4 +132,8 @@ This repository is continuously updated as I learn new Python concepts.
 
 GitHub: https://github.com/porialinux
 
-linker: https://linktr.ee/porialinux
+Links: https://linktr.ee/porialinux
+
+
+## License
+MIT — see [LICENSE](LICENSE).
